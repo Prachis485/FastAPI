@@ -1,0 +1,27 @@
+FastAPI is a modern python web framework used to built APIs quickly and efficient.
+Released in 2018.
+
+Built on two different library: 
+    1-Starlette(web parts handle:route,request,response) + 2-pydantic(data validation)
+
+Server Used=ASGI (Asynchronous Server Gateway Interways)
+    Uvicorn (most common)    #multiple requests in a time
+    Hypercorn
+
+-------------------------------------
+ WSGI (Web Server Gateway Interways)       # Flask detail
+     Gunicorn (Flask,Django)               # 1 request in a time
+-------------------------------------  
+
+1-High Performance
+2-Async support (native)
+3-Auto API Documentation(HTML rendering)
+     /redoc
+     /Swagger UI
+
+4-Automatic Data Validation 
+ 
+
+Client -> FastAPI Router -> Schema Validation -> ORM model -> MySQL Database
+
+Docker: Docker is a containerization tool.
